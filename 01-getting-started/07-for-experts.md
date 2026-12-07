@@ -110,8 +110,9 @@ Use `curl.exe`, not `curl`. In Windows PowerShell, `curl` is a different command
 
 ## The terminal version of opencode
 
-The terminal version (the `opencode` command, installed with the commands on
-<https://opencode.ai/download>) uses the same settings file and the same models.
+The terminal version (the `opencode` command, installed with the commands under
+**Install** in the Terminal card of <https://opencode.ai/>) uses the same
+settings file and the same models.
 It is handy for scripts, for example `opencode run "summarise data.csv"`. It
 reads the key from opencode's own file or from `PLGRID_API_KEY`.
 

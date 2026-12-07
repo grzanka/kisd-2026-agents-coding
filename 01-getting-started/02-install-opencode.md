@@ -2,19 +2,22 @@
 
 Open your web browser and go to <https://opencode.ai/>.
 
+The home page shows four cards: **Desktop**, **Terminal**, **Mobile** and
+**SDK**. We use the first one, **Desktop**.
+
+<img src="images/02-install-1-home.png" alt="opencode home page with four cards: Desktop, Terminal, Mobile and SDK, each with a button below" width="700">
+
 > [!WARNING]
-> Do **not** run the command shown on the home page
-> (`curl -fsSL https://opencode.ai/v2/install | bash`), or any other command
-> from the list. They install the **terminal** version of opencode. We use the
+> Do **not** use the **Install** button of the **Terminal** card, and do not
+> run any command it shows, such as
+> `curl -fsSL https://opencode.ai/v2/install | bash`. They install the **terminal** version of opencode. We use the
 > **desktop** app.
 
-<img src="images/02-install-1-home.png" alt="opencode home page with a curl command and the Download button" width="700">
+Under the **Desktop** card, click the small arrow **⌄** right of the
+**Download for …** button. A list of computers opens. Click the row for your
+computer, and the download starts:
 
-Click **Download** in the top right corner. The download page has two parts.
-Skip **[1] OpenCode Terminal**. Go to **[2] OpenCode Desktop** and click
-**Download** in the row for your computer:
-
-<img src="images/02-install-2-download.png" alt="opencode download page: Terminal commands at the top, Desktop downloads below" width="700">
+<img src="images/02-install-2-download.png" alt="The Desktop card with its download list open: macOS, Windows and Linux rows" width="450">
 
 | Your computer | Row to choose |
 |---|---|
@@ -22,10 +25,17 @@ Skip **[1] OpenCode Terminal**. Go to **[2] OpenCode Desktop** and click
 | Windows on a Snapdragon processor (some laptops from 2024 on) | **Windows (ARM64)** |
 | Mac from late 2020 on, with an M1, M2, M3, M4… chip | **macOS (Apple Silicon)** |
 | Older Mac with an Intel processor | **macOS (Intel)** |
-| Ubuntu, Debian, Linux Mint | **Linux (.deb)** |
-| Fedora, Red Hat, openSUSE | **Linux (.rpm)** |
+| Ubuntu, Debian, Linux Mint | **Linux (.deb, x64)** |
+| Fedora, Red Hat, openSUSE | **Linux (.rpm, x64)** |
+| Any other Linux | **Linux (AppImage, x64)** |
 
-Not sure which one you have? Read the two explanations below.
+Not sure which one you have? Read the two explanations below. Linux on an ARM
+computer (such as a Raspberry Pi) takes the matching **ARM64** row.
+
+The big **Download for …** button guesses your system from your browser. It
+is right for most people, but it may pick x64 on an ARM64 laptop, so the list
+is the safer choice. The file is large (about 280 MB on Windows): give it a few
+minutes.
 
 Open the downloaded file and follow the installer.
 
@@ -33,8 +43,10 @@ Open the downloaded file and follow the installer.
   *Windows protected your PC*, check that you downloaded the file from
   opencode.ai, then click **More info → Run anyway**.
 - **macOS:** open the downloaded file and drag opencode into *Applications*.
-- **Linux:** open the file with your software installer, or install it from the
-  terminal with your package manager.
+- **Linux:** open the `.deb` or `.rpm` file with your software installer, or
+  install it from the terminal with your package manager. An AppImage needs no
+  installation: mark it as executable (file properties, or `chmod +x`) and run
+  it.
 
 Start the app: press the **Windows** key, type `opencode`, and press **Enter**.
 On macOS, open it from Launchpad; on Linux, from the application menu.
@@ -89,7 +101,8 @@ says *x64-based processor* or *ARM-based processor*. If you are not sure, choose
 
 ## Sources
 
-- opencode download page: <https://opencode.ai/download>
+- opencode home page, with the downloads in the Desktop card: <https://opencode.ai/>
+- opencode desktop app: <https://opencode.ai/desktop>
 
 ---
 
